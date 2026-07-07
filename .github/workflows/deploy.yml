@@ -9,8 +9,8 @@ env:
   ECR_REPOSITORY: innovatech/frontend
   DEPLOYMENT_NAME: frontend-deployment
   EKS_CLUSTER: innovatech-cluster
-  VITE_API_VENTAS_URL: http://a3f5614ee98fe41d5a0b2294bfb9cfad-703208842.us-east-1.elb.amazonaws.com:8080
-  VITE_API_DESPACHOS_URL: http://a4691ce647cbc4f2c8accb6d34e05d91-46343221.us-east-1.elb.amazonaws.com:8081
+  VITE_API_VENTAS_URL: http://af05a82a55e0f47c29cd020780630173-1890042066.us-east-1.elb.amazonaws.com:8080
+  VITE_API_DESPACHOS_URL: http://a563b7f4a143e4db3ad5f74ad9fcd576-210048148.us-east-1.elb.amazonaws.com:8081
 
 jobs:
   build-and-deploy:
